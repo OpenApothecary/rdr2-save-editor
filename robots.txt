@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://openapothecary.github.io/rdr2-save-editor/sitemap.xml
